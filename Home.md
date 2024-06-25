@@ -1,5 +1,5 @@
 ### Home Page (README.md)
-```markdown
+
 # Keyrun - Advanced Scratch Project
 
 Welcome to the Keyrun project Wiki! This repository contains all the information about my internship project, Keyrun, a typing game designed to push the limits of Scratch. The game utilizes the Keycube, a cube-shaped keyboard with five faces designed by Damien Brun. This wiki details the project's objectives, challenges, methodology, and results.
@@ -62,10 +62,10 @@ This internship was a valuable experience, allowing me to explore the advanced c
 - [Scratch Documentation](https://scratch.mit.edu/educators/#resources)
 - [Scratch Wiki](https://en.scratch-wiki.info/)
 - [Keycube Speedrun on Figma](https://www.figma.com/file/ITSrusvluyXAS0s8secNZ8/Keycube-Speedrun?type=design&node-id=0-1&mode=design&t=nwXXF9gxRl2Eb16a-0)
-```
+
 
 ### Page for Scratch Details (Scratch.md)
-```markdown
+
 # Keyrun - Scratch Development
 
 ## Introduction
@@ -96,10 +96,10 @@ Animations were created with 120 frames to simulate continuous movement. Backgro
 The game's resolution was adjusted to 480x360, significantly reducing the size of each image and improving performance.
 
 [Back to Home](README.md)
-```
+
 
 ### Page for Blender Details (Blender.md)
-```markdown
+
 # Keyrun - Blender Development
 
 ## Introduction
@@ -127,10 +127,10 @@ Aligning the 3D models and setting up the camera correctly posed significant cha
 (Include various images of the process from Blender modeling to integration with Scratch.)
 
 [Back to Home](README.md)
-```
+
 
 ### Challenges and Solutions Page (Challenges.md)
-```markdown
+
 # Keyrun - Challenges and Solutions
 
 ## Introduction
@@ -158,10 +158,10 @@ This page details the challenges encountered during the development of Keyrun an
 - **Score Bug at 10k:** Unable to resolve due to theoretical infinite game design but practical limitations.
 
 [Back to Home](README.md)
-```
+
 
 ### Results and Learnings Page (Results.md)
-```markdown
+
 # Keyrun - Results and Learnings
 
 ## Overview
@@ -184,7 +184,7 @@ This page summarizes the overall results and key learnings from the Keyrun proje
 Keyrun successfully pushed the boundaries of what is possible with Scratch, showcasing its potential for more advanced projects. The experience provided valuable insights and skills applicable to future projects.
 
 [Back to Home](README.md)
-```
+
 
 ### Conclusion Page (Conclusion.md)
 ```markdown
@@ -202,10 +202,10 @@ Potential future improvements include:
 I would like to thank my supervisor and the Keycube community for their support and feedback throughout this project.
 
 [Back to Home](README.md)
-```
+
 
 ### References Page (References.md)
-```markdown
+
 # Keyrun - References
 
 ## Resources
@@ -223,15 +223,10 @@ Blender Tutorials on YouTube](https://www.youtube.com/)
 - **Figma:** For game design and modeling.
 
 [Back to Home](README.md)
-```
+
 
 ### Adding Images
 For each section where you want to include images, you can use the following markdown syntax to embed images:
 
-```markdown
+
 ![Image Description](image_url)
-```
-
-Replace `image_url` with the actual URL of your image. If the images are stored in the repository, use relative paths.
-
-This structure should cover all aspects of your project comprehensively. Let me know if there are any additional details or sections you would like to include!
