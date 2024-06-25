@@ -187,7 +187,7 @@ Keyrun successfully pushed the boundaries of what is possible with Scratch, show
 
 
 ### Conclusion Page (Conclusion.md)
-```markdown
+
 # Keyrun - Conclusion
 
 ## Summary
