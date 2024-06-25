@@ -226,7 +226,4 @@ Blender Tutorials on YouTube](https://www.youtube.com/)
 
 
 ### Adding Images
-For each section where you want to include images, you can use the following markdown syntax to embed images:
-
-
 ![Image Description](image_url)
