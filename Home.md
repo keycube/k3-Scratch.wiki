@@ -63,3 +63,5 @@ This internship was a valuable experience, allowing me to explore the advanced c
 - [Scratch Documentation](https://scratch.mit.edu/educators/#resources)
 - [Scratch Wiki](https://en.scratch-wiki.info/)
 - [Keycube Speedrun on Figma](https://www.figma.com/file/ITSrusvluyXAS0s8secNZ8/Keycube-Speedrun?type=design&node-id=0-1&mode=design&t=nwXXF9gxRl2Eb16a-0)
+
+[Go to references page](References.md)
