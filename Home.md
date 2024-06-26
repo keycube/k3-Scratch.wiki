@@ -1,6 +1,6 @@
 Welcome to the Keyrun project Wiki! This repository contains all the information about my internship project, Keyrun, a typing game designed to push the limits of Scratch. The game utilizes the keycube, a cube-shaped keyboard with five faces designed by Damien Brun. This wiki details the project's objectives, challenges, methodology, and results.
 
-## Table of Contents
+#  Table of Contents
 - [Introduction](#introduction)
 - [Objectives](#objectives)
 - [Methodology](#methodology)
