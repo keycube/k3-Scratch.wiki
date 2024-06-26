@@ -57,6 +57,8 @@ The project successfully demonstrated the potential of Scratch for creating comp
 ## Conclusion
 This internship was a valuable experience, allowing me to explore the advanced capabilities of Scratch and develop a unique and challenging game. The documentation provided here aims to inspire others to push the boundaries of Scratch.
 
+[Go to conclusion page](Conclusion.md)
+
 ## References
 - [Scratch Documentation](https://scratch.mit.edu/educators/#resources)
 - [Scratch Wiki](https://en.scratch-wiki.info/)
