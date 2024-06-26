@@ -41,6 +41,7 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 ### Development Tools
 - **Scratch:** For game development and animation.
 - **Blender:** For creating the 3D retrowave background and cubes.
+- [Go to Blender page](Blender.md)
 - **Figma:** For designing the game model.
 
 ## Challenges and Solutions
