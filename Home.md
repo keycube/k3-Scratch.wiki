@@ -54,6 +54,8 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 ## Results and Learnings
 The project successfully demonstrated the potential of Scratch for creating complex applications, incorporating 3D elements and video-like animations. Despite remaining bugs, the game is a testament to the power and versatility of Scratch.
 
+[Go to results page](Results.md)
+
 ## Conclusion
 This internship was a valuable experience, allowing me to explore the advanced capabilities of Scratch and develop a unique and challenging game. The documentation provided here aims to inspire others to push the boundaries of Scratch.
 
