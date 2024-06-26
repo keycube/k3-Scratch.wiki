@@ -49,6 +49,8 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 - **Block Constraints:** Managed constraints by optimizing code and using creative workarounds for features not supported by Scratch.
 - **Bugs and Performance Issues:** Addressed numerous bugs, including the score increase issue and sprite initialization.
 
+[Go to Challenges page](Challenges.md)
+
 ## Results and Learnings
 The project successfully demonstrated the potential of Scratch for creating complex applications, incorporating 3D elements and video-like animations. Despite remaining bugs, the game is a testament to the power and versatility of Scratch.
 
