@@ -38,7 +38,6 @@ The cubes, central to the gameplay, were designed with distinct textures and ani
 ![](https://media.discordapp.net/attachments/1249786468722020383/1256006736582807635/0108.png?ex=667f32ed&is=667de16d&hm=9b4d7726c146df269e4c963c176a06a1202236d514b6a0e19d0ee4e77fd91a8c&=&format=webp&quality=lossless&width=528&height=396)
 ![](https://media.discordapp.net/attachments/1249786468722020383/1256006780236988446/0108.png?ex=667f32f7&is=667de177&hm=f2f8c232ebd72f97928368800281cccb312cf6eb3c6ef1b46f4325b9889dfec7&=&format=webp&quality=lossless&width=528&height=396)
 ![](https://media.discordapp.net/attachments/1249786468722020383/1256006812562362468/0108.png?ex=667f32ff&is=667de17f&hm=528a67ed2328c4941869cba8357bca18c4ec5e9e9550f6f4f16451d7da6e92d4&=&format=webp&quality=lossless&width=528&height=396)
-![](https://media.discordapp.net/attachments/1249786468722020383/1256006812562362468/0108.png?ex=667f32ff&is=667de17f&hm=528a67ed2328c4941869cba8357bca18c4ec5e9e9550f6f4f16451d7da6e92d4&=&format=webp&quality=lossless&width=528&height=396)
 
 ## Animation and Rendering
 ### Challenge: Creating Smooth Animations
