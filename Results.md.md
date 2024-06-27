@@ -71,23 +71,19 @@ The development of Keyrun also enhanced several soft skills:
 - **Problem-Solving:**
   Developed robust problem-solving skills by addressing various technical challenges and bugs.
 
-  ![Problem Solving](path/to/problem_solving.png)
+  ![](https://media.discordapp.net/attachments/1218012946886557777/1253699575357636780/image.png?ex=667eb737&is=667d65b7&hm=81f77aacc8a0f46a95724d4d2e53ef3b98f6c7caed69c7f1a1d20da65d5c53a9&=&format=webp&quality=lossless&width=1259&height=542)
 
 - **Project Management:**
   Improved project management abilities through planning, iterative development, and continuous testing.
 
-  ![Project Management](path/to/project_management.png)
+  ![](https://media.discordapp.net/attachments/1249786468722020383/1255952754329780335/image.png?ex=667f00a7&is=667daf27&hm=86d868d725c4837790fe187e92ac52b9a81d3cbe58fb3892d7af75dc70e70f3f&=&format=webp&quality=lossless&width=605&height=310)
 
 ### Personal Development
 - **Resilience and Persistence:**
   The project demanded a high level of persistence and resilience, particularly when dealing with complex bugs and performance issues.
 
-  ![Resilience](path/to/resilience.png)
-
 - **Attention to Detail:**
   Enhanced attention to detail, crucial for debugging and ensuring seamless integration of various components.
-
-  ![Attention to Detail](path/to/attention_to_detail.png)
 
 ## Challenges Overcome
 ### Technical Challenges
@@ -96,23 +92,15 @@ Several technical hurdles were encountered and successfully overcome:
 - **Scratch Performance Limitations:**
   Addressed by optimizing code and managing resources efficiently.
 
-  ![Performance Optimization](path/to/performance_optimization.png)
-
 - **Complex Bug Fixes:**
   Persistent bugs such as the red cube issue and the score bug at 10k were mitigated as much as possible within the constraints of Scratch.
-
-  ![Bug Fixes](path/to/bug_fixes.png)
 
 ### Learning Curve
 - **Blender Mastery:**
   Transitioning from a beginner to a proficient user of Blender through extensive practice and tutorials.
 
-  ![Blender Learning Curve](path/to/blender_learning_curve.png)
-
 - **Effective Use of Scratch:**
   Learning to leverage Scratch’s capabilities to their fullest extent through creative and critical thinking.
-
-  ![Scratch Learning Curve](path/to/scratch_learning_curve.png)
 
 ## Future Improvements
 ### Additional Game Modes
