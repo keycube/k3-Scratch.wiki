@@ -106,30 +106,27 @@ Several technical hurdles were encountered and successfully overcome:
 ### Additional Game Modes
 Exploring the addition of a second game mode where players type entire words instead of single letters, adding complexity and variety to the gameplay.
 
-![Future Game Modes](path/to/future_game_modes.png)
+![](https://media.discordapp.net/attachments/1249786468722020383/1255955382438989824/image.png?ex=667f0319&is=667db199&hm=afbf725d36ad83c7357a4161384ac3ce9fd10394c290095ee5b80bb285abbf26&=&format=webp&quality=lossless&width=1019&height=565)
 
 ### Enhanced Functionality
 - **Pause Button:** Implementing a functional pause button to improve user experience.
 - **Advanced Animations:** Further refining the animations for even smoother and more visually appealing gameplay.
 
-![Enhanced Functionality](path/to/enhanced_functionality.png)
-
 ### Performance Optimization
 Continued efforts to optimize game performance, focusing on reducing latency and handling larger, more complex projects efficiently.
-
-![Performance Optimization](path/to/performance_optimization_2.png)
 
 ## Final Thoughts
 The Keyrun project was an ambitious endeavor that successfully demonstrated the potential of Scratch for complex and sophisticated applications. By pushing the limits of the platform, we were able to create a unique and engaging game that incorporates advanced features such as 3D elements and video animations.
 
 This project serves as an inspiration for future developers to explore the possibilities within Scratch and other educational tools, highlighting the importance of creativity, innovation, and persistence in overcoming technical challenges.
 
-![Final Game Screenshot](path/to/final_game_screenshot.png)
+![](https://media.discordapp.net/attachments/1249786468722020383/1255955714078281890/image.png?ex=667f0368&is=667db1e8&hm=3e0105f1e3514be0bf8388bacf91a3dfacd019e68694134b61d39f44ec49b063&=&format=webp&quality=lossless&width=869&height=651)
+![](https://media.discordapp.net/attachments/1249786468722020383/1255928172537712650/image.png?ex=667ee9c2&is=667d9842&hm=72100dadc65d1fca932cb6a2817cce4fedc30059149c36e596d6c71b6532d0ce&=&format=webp&quality=lossless&width=825&height=651)
 
 ## Acknowledgments
 I would like to thank my supervisor and the Keycube community for their invaluable support and feedback throughout this project. Their guidance and insights were crucial in bringing Keyrun to life.
 
-![Keycube Logo](path/to/keycube_logo.png)
+![](https://media.discordapp.net/attachments/1249786468722020383/1255956013157191854/LogoPNG.png?ex=667f03b0&is=667db230&hm=cdc8c33202500ae48042109578afe414938cfaf117568352cd627d7e1fa38e0d&=&format=webp&quality=lossless&width=385&height=385)
 
 ## Contact Information
 For more information about the Keyrun project or to discuss potential collaborations, please feel free to contact me:
