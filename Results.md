@@ -128,12 +128,4 @@ I would like to thank my supervisor and the Keycube community for their invaluab
 
 ![Keyrun Logo](https://github.com/keycube/k3-Scratch/blob/main/Keyrun/LogoPNG.png)
 
-## Contact Information
-For more information about the Keyrun project or to discuss potential collaborations, please feel free to contact me:
-
-**Theo Poulain**  
-3rd Year Computer Science Student  
-Email: [theo.poulain@example.com](mailto:theo.poulain@example.com)  
-GitHub: [github.com/theopoulain](https://github.com/theopoulain)  
-
 [Back to Home](README)
