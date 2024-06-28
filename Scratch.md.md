@@ -17,7 +17,7 @@ Each sprite had its own scripts, meticulously crafted to handle various game mec
 - **Player Sprite Script:** Used to detect key presses and update the score.
 - **Cube Sprite Script:** Controlled the movement and disappearance of cubes upon correct key presses.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1256010277275828256/image.png?ex=667f3639&is=667de4b9&hm=1f06c0b59c09ccaa0212b5fbcf95f4fcc0ba71003448871bb02d390588a1b2bf&=&format=webp&quality=lossless&width=605&height=286)
+![Script example](https://media.discordapp.net/attachments/1249786468722020383/1256010277275828256/image.png?ex=667f3639&is=667de4b9&hm=1f06c0b59c09ccaa0212b5fbcf95f4fcc0ba71003448871bb02d390588a1b2bf&=&format=webp&quality=lossless&width=605&height=286)
 
 ## Initial Challenges
 ### Learning Curve and Block Limitations
@@ -30,7 +30,7 @@ Each sprite had its own scripts, meticulously crafted to handle various game mec
 
 ![Optimisation of the score](https://media.discordapp.net/attachments/1249786468722020383/1256010821511938149/image.png?ex=667f36bb&is=667de53b&hm=b8b4c3de4066fcf7a25e551a796cf86030316541b49587081b477d94444aeb50&=&format=webp&quality=lossless&width=823&height=651)
 For example : 
-![](https://media.discordapp.net/attachments/1249786468722020383/1256011446333214830/image.png?ex=667f3750&is=667de5d0&hm=f7a6a3f87d54a01ebb304796f9aba83e7b2261f449dc4de8c58be624f51766eb&=&format=webp&quality=lossless&width=503&height=385)
+![Optimisation of the background change](https://media.discordapp.net/attachments/1249786468722020383/1256011446333214830/image.png?ex=667f3750&is=667de5d0&hm=f7a6a3f87d54a01ebb304796f9aba83e7b2261f449dc4de8c58be624f51766eb&=&format=webp&quality=lossless&width=503&height=385)
 Here at the left we got the optimization of the script of the right.
 
 
@@ -39,13 +39,13 @@ Here at the left we got the optimization of the script of the right.
 **Challenge:** Scratch does not support video playback.
 **Solution:** Created frame-by-frame animations by converting video clips into individual frames and using sprite costumes to simulate continuous playback.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1256011479547777175/image.png?ex=667f3758&is=667de5d8&hm=28dcf2c6cb3c50bec30b0202c90fbee1bbadcaa60e1385afb41e50b8ebb39162&=&format=webp&quality=lossless&width=258&height=380)
+![video animation](https://media.discordapp.net/attachments/1249786468722020383/1256011479547777175/image.png?ex=667f3758&is=667de5d8&hm=28dcf2c6cb3c50bec30b0202c90fbee1bbadcaa60e1385afb41e50b8ebb39162&=&format=webp&quality=lossless&width=258&height=380)
 
 ### Sound Integration
 **Challenge:** Integrating sound effects and ensuring they play at the correct times.
 **Solution:** Used Scratch's sound blocks to add and manage sound effects, ensuring they synchronized with the game events.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1256011934881288302/image.png?ex=667f37c4&is=667de644&hm=b50639569b1d2005d71febbe47abcc3b8af13efb2dc3416492ee8a1146b9abf3&=&format=webp&quality=lossless&width=1259&height=521)
+![Integration sounds](https://media.discordapp.net/attachments/1249786468722020383/1256011934881288302/image.png?ex=667f37c4&is=667de644&hm=b50639569b1d2005d71febbe47abcc3b8af13efb2dc3416492ee8a1146b9abf3&=&format=webp&quality=lossless&width=1259&height=521)
 
 ## Bug Fixing
 ### Score Increase Bug
@@ -56,7 +56,7 @@ Here at the left we got the optimization of the script of the right.
 **Challenge:** Correctly initializing sprites to prevent unexpected behaviors.
 **Solution:** Established initialization routines that set the position and state of each sprite at the start of the game.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1256012124833058826/image.png?ex=667f37f2&is=667de672&hm=df7c5fdeb483bb978a25de8dd512b907b2994b039600e3b2ba7dd1870e1afefa&=&format=webp&quality=lossless&width=578&height=445)
+![Initialization](https://media.discordapp.net/attachments/1249786468722020383/1256012124833058826/image.png?ex=667f37f2&is=667de672&hm=df7c5fdeb483bb978a25de8dd512b907b2994b039600e3b2ba7dd1870e1afefa&=&format=webp&quality=lossless&width=578&height=445)
 
 ## Testing and Iteration
 **Challenge:** Ensuring the game was free of bugs and performed well.
@@ -67,9 +67,9 @@ Here at the left we got the optimization of the script of the right.
 **Challenge:** Designing an intuitive and visually appealing interface.
 **Solution:** Used Figma to plan the interface layout, ensuring a user-friendly design. Implemented changes based on user feedback to improve the interface's usability.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1255955714078281890/image.png?ex=667f0368&is=667db1e8&hm=3e0105f1e3514be0bf8388bacf91a3dfacd019e68694134b61d39f44ec49b063&=&format=webp&quality=lossless&width=869&height=651)
+![Design of the home page](https://media.discordapp.net/attachments/1249786468722020383/1255955714078281890/image.png?ex=667f0368&is=667db1e8&hm=3e0105f1e3514be0bf8388bacf91a3dfacd019e68694134b61d39f44ec49b063&=&format=webp&quality=lossless&width=869&height=651)
 Before we have and other interface to choose the difficulty but this interface, after thinking about it, is useless so we have put the difficulty selection on the first interface that the player will see.
-![](https://media.discordapp.net/attachments/1249786468722020383/1256012450403454976/DifficultySelection.png?ex=667f383f&is=667de6bf&hm=86ddf0620709eb5df95eb1ada955456de80f97497f3c05a9c37cb4b15a915a0f&=&format=webp&quality=lossless&width=1139&height=651)
+![Difficulty selection](https://media.discordapp.net/attachments/1249786468722020383/1256012450403454976/DifficultySelection.png?ex=667f383f&is=667de6bf&hm=86ddf0620709eb5df95eb1ada955456de80f97497f3c05a9c37cb4b15a915a0f&=&format=webp&quality=lossless&width=1139&height=651)
 
 ### Addressing UI Challenges
 **Challenge:** Handling space constraints and ensuring all elements were visible and accessible.
@@ -82,7 +82,7 @@ Before we have and other interface to choose the difficulty but this interface, 
 **Challenge:** Managing multiple costumes for smooth animations.
 **Solution:** Each sprite had multiple costumes to create fluid animations. Transitions between costumes were carefully managed to ensure they appeared seamless.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1256013274814742628/image.png?ex=667f3904&is=667de784&hm=78377d79aa95a6d3164532540f5ddc53a7aae8161ae869dd3bc4a12da09d3716&=&format=webp&quality=lossless&width=605&height=344)
+![Costume management](https://media.discordapp.net/attachments/1249786468722020383/1256013274814742628/image.png?ex=667f3904&is=667de784&hm=78377d79aa95a6d3164532540f5ddc53a7aae8161ae869dd3bc4a12da09d3716&=&format=webp&quality=lossless&width=605&height=344)
 
 ## Community and Resources
 **Challenge:** Leveraging community resources for better development.
@@ -91,6 +91,6 @@ Before we have and other interface to choose the difficulty but this interface, 
 ## Conclusion
 Developing Keyrun in Scratch was a challenging yet rewarding experience. By overcoming various technical and design challenges, the project showcased Scratch's potential for creating complex, visually engaging games. The experience also provided valuable insights into effective problem-solving and optimization techniques.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1255928172537712650/image.png?ex=667ee9c2&is=667d9842&hm=72100dadc65d1fca932cb6a2817cce4fedc30059149c36e596d6c71b6532d0ce&=&format=webp&quality=lossless&width=825&height=651)
+![Game](https://media.discordapp.net/attachments/1249786468722020383/1255928172537712650/image.png?ex=667ee9c2&is=667d9842&hm=72100dadc65d1fca932cb6a2817cce4fedc30059149c36e596d6c71b6532d0ce&=&format=webp&quality=lossless&width=825&height=651)
 
 [Back to Home](README.md)
