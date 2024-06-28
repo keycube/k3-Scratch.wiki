@@ -12,7 +12,7 @@ The main goal of this internship project was to develop an advanced game using S
 2. **Integration with keycube:** Each line in the game corresponds to a face of the keycube, aligning with the innovative design of this new keyboard.
 3. **Retrowave Aesthetics:** The game features a vibrant, neon-colored retrowave style, achieved through careful design and the use of 3D models created in Blender.
 
-![Game](https://media.discordapp.net/attachments/1249786468722020383/1255928172537712650/image.png?ex=667ee9c2&is=667d9842&hm=72100dadc65d1fca932cb6a2817cce4fedc30059149c36e596d6c71b6532d0ce&=&format=webp&quality=lossless&width=488&height=385)
+![Game](https://github.com/keycube/k3-Scratch/blob/main/Keyrun/game2.png)
 
 ## Achievements and Innovations
 ### Advanced Scratch Techniques
