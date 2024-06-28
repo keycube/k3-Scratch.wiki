@@ -1,6 +1,8 @@
 Welcome to the Keyrun project Wiki! This repository contains all the information about my internship project, Keyrun, a typing game designed to push the limits of Scratch. The game utilizes the keycube, a cube-shaped keyboard with five faces designed by Damien Brun. This wiki details the project's objectives, challenges, methodology, and results.
 
-## Table of Contents
+![Game interface](https://github.com/keycube/k3-Scratch/blob/main/Keyrun/game2.png)
+
+#  Table of Contents
 - [Introduction](#introduction)
 - [Objectives](#objectives)
 - [Methodology](#methodology)
@@ -14,7 +16,7 @@ Welcome to the Keyrun project Wiki! This repository contains all the information
 - [References](#references)
 
 ## Introduction
-During my internship, I aimed to push the limits of Scratch by creating Keyrun, a complex typing game that integrates the innovative Keycube keyboard. This game features retrowave aesthetics and challenging gameplay mechanics.
+During my internship, I aimed to push the limits of Scratch by creating Keyrun, a complex typing game that integrates the innovative keycube keyboard. This game features retrowave aesthetics and challenging gameplay mechanics.
 
 ## Objectives
 The primary objectives of this internship were:
@@ -40,10 +42,10 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 
 ### Development Tools
 - **Scratch:** For game development and animation.
-- [Go to Scratch page](Scratch.md)
+- [Go to Scratch page](Scratch)
 
 - **Blender:** For creating the 3D retrowave background and cubes.
-- [Go to Blender page](Blender.md)
+- [Go to Blender page](Blender)
 
 - **Figma:** For designing the game model.
 
@@ -52,21 +54,21 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 - **Block Constraints:** Managed constraints by optimizing code and using creative workarounds for features not supported by Scratch.
 - **Bugs and Performance Issues:** Addressed numerous bugs, including the score increase issue and sprite initialization.
 
-[Go to Challenges page](Challenges.md)
+[Go to Challenges page](Challenges)
 
 ## Results and Learnings
 The project successfully demonstrated the potential of Scratch for creating complex applications, incorporating 3D elements and video-like animations. Despite remaining bugs, the game is a testament to the power and versatility of Scratch.
 
-[Go to results page](Results.md)
+[Go to results page](Results)
 
 ## Conclusion
 This internship was a valuable experience, allowing me to explore the advanced capabilities of Scratch and develop a unique and challenging game. The documentation provided here aims to inspire others to push the boundaries of Scratch.
 
-[Go to conclusion page](Conclusion.md)
+[Go to conclusion page](Conclusion)
 
 ## References
 - [Scratch Documentation](https://scratch.mit.edu/educators/#resources)
 - [Scratch Wiki](https://en.scratch-wiki.info/)
 - [Keycube Speedrun on Figma](https://www.figma.com/file/ITSrusvluyXAS0s8secNZ8/Keycube-Speedrun?type=design&node-id=0-1&mode=design&t=nwXXF9gxRl2Eb16a-0)
 
-[Go to references page](References.md)
+[Go to references page](References)
