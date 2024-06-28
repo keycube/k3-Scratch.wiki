@@ -10,7 +10,7 @@ The Keyrun project succeeded in incorporating several advanced features that are
 - **3D Elements and Animations:**
   By using Blender to create 3D models and converting these models into frame-by-frame animations, I managed to integrate 3D-like visuals into the 2D environment of Scratch.
 
-![](https://media.discordapp.net/attachments/1249786468722020383/1255947001477201940/Capture_decran_2024-06-27_141508.png?ex=667efb4b&is=667da9cb&hm=b1d020e8742ff24d505c0629fe5a8be16dc4098aaf31284da43ef5891cccbd4a&=&format=webp&quality=lossless&width=605&height=338)
+![Animation](https://media.discordapp.net/attachments/1249786468722020383/1255947001477201940/Capture_decran_2024-06-27_141508.png?ex=667efb4b&is=667da9cb&hm=b1d020e8742ff24d505c0629fe5a8be16dc4098aaf31284da43ef5891cccbd4a&=&format=webp&quality=lossless&width=605&height=338)
 
 - **Video Simulation:**
   Videos were simulated by breaking them into individual frames and creating sprites that rapidly change costumes to mimic video playback.
