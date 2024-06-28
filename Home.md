@@ -42,7 +42,7 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 
 ### Development Tools
 - **Scratch:** For game development and animation.
-- [Go to Scratch page](Scratch.md)
+- [Go to Scratch page](Scratch)
 
 - **Blender:** For creating the 3D retrowave background and cubes.
 - [Go to Blender page](Blender)
@@ -54,21 +54,21 @@ Keyrun is a typing game with a retrowave style where players must type letters t
 - **Block Constraints:** Managed constraints by optimizing code and using creative workarounds for features not supported by Scratch.
 - **Bugs and Performance Issues:** Addressed numerous bugs, including the score increase issue and sprite initialization.
 
-[Go to Challenges page](Challenges.md)
+[Go to Challenges page](Challenges)
 
 ## Results and Learnings
 The project successfully demonstrated the potential of Scratch for creating complex applications, incorporating 3D elements and video-like animations. Despite remaining bugs, the game is a testament to the power and versatility of Scratch.
 
-[Go to results page](Results.md)
+[Go to results page](Results)
 
 ## Conclusion
 This internship was a valuable experience, allowing me to explore the advanced capabilities of Scratch and develop a unique and challenging game. The documentation provided here aims to inspire others to push the boundaries of Scratch.
 
-[Go to conclusion page](Conclusion.md)
+[Go to conclusion page](Conclusion)
 
 ## References
 - [Scratch Documentation](https://scratch.mit.edu/educators/#resources)
 - [Scratch Wiki](https://en.scratch-wiki.info/)
 - [Keycube Speedrun on Figma](https://www.figma.com/file/ITSrusvluyXAS0s8secNZ8/Keycube-Speedrun?type=design&node-id=0-1&mode=design&t=nwXXF9gxRl2Eb16a-0)
 
-[Go to references page](References.md)
+[Go to references page](References)
