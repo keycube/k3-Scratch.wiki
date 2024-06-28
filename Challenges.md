@@ -97,4 +97,4 @@ Blender played a crucial role in creating the 3D elements and animations for Key
 - **Score Bug at 10k:** Unable to resolve due to theoretical infinite game design but practical limitations, the cube stop to appear. With my better computer I was able to go to a score of more than 15k without the bug. 
 ![10k bug](https://github.com/keycube/k3-Scratch/blob/main/Keyrun/Redcubebug.png)
 
-[Back to Home](README.md)
+[Back to Home](README)
